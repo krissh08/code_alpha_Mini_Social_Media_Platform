@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConnectHub - Mini Social Media Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js"></script>
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="spinner"></div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const token = getToken();
+      if (token) {
+        window.location.href = 'feed.html';
+      } else {
+        window.location.href = 'login.html';
+      }
+    });
+  </script>
+</body>
+</html>
